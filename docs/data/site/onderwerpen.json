@@ -650,6 +650,7 @@
       "12573",
       "16133",
       "15445",
+      "16714",
       "16167",
       "14888",
       "14890",
@@ -844,6 +845,7 @@
       "11858",
       "10180",
       "10380",
+      "16706",
       "14833",
       "8413",
       "8309",
@@ -2726,6 +2728,20 @@
     ]
   },
   {
+    "uri": "http://www.wikidata.org/entity/Q9309699",
+    "label": "Madonna met kind",
+    "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Frari%20%28Venice%29%20-%20Sacristy%20-%20triptych%20by%20Giovanni%20Bellini%20-%20The%20Vigrine%20and%20Child.jpg",
+    "schildering_ids": [
+      "13951",
+      "16714",
+      "14171",
+      "8550",
+      "8314",
+      "14333",
+      "15942"
+    ]
+  },
+  {
     "uri": "http://www.wikidata.org/entity/Q2413314",
     "label": "kan",
     "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Voller%20gr%C3%BCner%20Weinkranz%20Krug%200%2C8l.jpg",
@@ -3087,19 +3103,6 @@
       "13785",
       "14058",
       "8302"
-    ]
-  },
-  {
-    "uri": "http://www.wikidata.org/entity/Q9309699",
-    "label": "Madonna met kind",
-    "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Frari%20%28Venice%29%20-%20Sacristy%20-%20triptych%20by%20Giovanni%20Bellini%20-%20The%20Vigrine%20and%20Child.jpg",
-    "schildering_ids": [
-      "13951",
-      "14171",
-      "8550",
-      "8314",
-      "14333",
-      "15942"
     ]
   },
   {
@@ -4589,6 +4592,16 @@
     ]
   },
   {
+    "uri": "http://www.wikidata.org/entity/Q1140484",
+    "label": "boom van Jesse",
+    "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Cod%20St%20Peter%20perg%20139%20Scherenberg-Psalter%207v.jpg",
+    "schildering_ids": [
+      "12004",
+      "16184",
+      "16703"
+    ]
+  },
+  {
     "uri": "http://www.wikidata.org/entity/Q8355",
     "label": "viool",
     "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Violin%20VL100.png",
@@ -4996,6 +5009,16 @@
       "12552",
       "12286",
       "12169"
+    ]
+  },
+  {
+    "uri": "http://www.wikidata.org/entity/Q4489450",
+    "label": "hemel",
+    "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Paradiso%20Canto%2031%20%28148200393%29.jpg",
+    "schildering_ids": [
+      "16714",
+      "8289",
+      "8281"
     ]
   },
   {
@@ -5550,15 +5573,6 @@
     "schildering_ids": [
       "10981",
       "12556"
-    ]
-  },
-  {
-    "uri": "http://www.wikidata.org/entity/Q1140484",
-    "label": "boom van Jesse",
-    "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Cod%20St%20Peter%20perg%20139%20Scherenberg-Psalter%207v.jpg",
-    "schildering_ids": [
-      "12004",
-      "16184"
     ]
   },
   {
@@ -6174,6 +6188,15 @@
     ]
   },
   {
+    "uri": "http://www.wikidata.org/entity/Q37302",
+    "label": "Heilige Geest",
+    "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Rom%2C%20Vatikan%2C%20Basilika%20St.%20Peter%2C%20Die%20Taube%20des%20Heiligen%20Geistes%20%28Cathedra%20Petri%2C%20Bernini%29.jpg",
+    "schildering_ids": [
+      "11969",
+      "16714"
+    ]
+  },
+  {
     "uri": "http://www.wikidata.org/entity/Q23640",
     "label": "kop",
     "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Bald%20Eagle%20Head%20sq.jpg",
@@ -6210,6 +6233,15 @@
     ]
   },
   {
+    "uri": "http://www.wikidata.org/entity/Q2617668",
+    "label": "Cunera van Rhenen",
+    "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/MCC-41026%20Cunera%20%282%29.tif",
+    "schildering_ids": [
+      "14742",
+      "16710"
+    ]
+  },
+  {
     "uri": "http://www.wikidata.org/entity/Q264499",
     "label": "Liduina van Schiedam",
     "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Liduina%20ijs.jpg",
@@ -6234,15 +6266,6 @@
     "schildering_ids": [
       "10227",
       "8455"
-    ]
-  },
-  {
-    "uri": "http://www.wikidata.org/entity/Q4489450",
-    "label": "hemel",
-    "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Paradiso%20Canto%2031%20%28148200393%29.jpg",
-    "schildering_ids": [
-      "8289",
-      "8281"
     ]
   },
   {
@@ -8744,19 +8767,27 @@
     ]
   },
   {
-    "uri": "http://www.wikidata.org/entity/Q37302",
-    "label": "Heilige Geest",
-    "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Rom%2C%20Vatikan%2C%20Basilika%20St.%20Peter%2C%20Die%20Taube%20des%20Heiligen%20Geistes%20%28Cathedra%20Petri%2C%20Bernini%29.jpg",
-    "schildering_ids": [
-      "11969"
-    ]
-  },
-  {
     "uri": "http://www.wikidata.org/entity/Q3530155",
     "label": "Tobias en de engel",
     "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Filippino%20Lippi%20016.jpg",
     "schildering_ids": [
       "12573"
+    ]
+  },
+  {
+    "uri": "http://www.wikidata.org/entity/Q137797255",
+    "label": "Man of Sorrows with Arma Christi",
+    "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Passion%20Leidenschaft-Michil-Schmerzensmann%20mit%20den%20Arma%20Christi%20DSC7469.jpg",
+    "schildering_ids": [
+      "16714"
+    ]
+  },
+  {
+    "uri": "http://www.wikidata.org/entity/Q186350",
+    "label": "God de Vader",
+    "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Raffaello%20-%20Visione%20di%20Ezechiele.jpg",
+    "schildering_ids": [
+      "16714"
     ]
   },
   {
@@ -8869,14 +8900,6 @@
     "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Tawny%20Owl%20in%20Fife%2C%20Scotland.jpg",
     "schildering_ids": [
       "8463"
-    ]
-  },
-  {
-    "uri": "http://www.wikidata.org/entity/Q2617668",
-    "label": "Cunera van Rhenen",
-    "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/MCC-41026%20Cunera%20%282%29.tif",
-    "schildering_ids": [
-      "14742"
     ]
   },
   {
@@ -9776,11 +9799,27 @@
     ]
   },
   {
+    "uri": "http://www.wikidata.org/entity/Q369691",
+    "label": "Ursula van Keulen",
+    "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Memling%20075.jpg",
+    "schildering_ids": [
+      "16710"
+    ]
+  },
+  {
     "uri": "http://www.wikidata.org/entity/Q30149195",
     "label": "bijbels concept",
     "afbeelding": null,
     "schildering_ids": [
       "15852"
+    ]
+  },
+  {
+    "uri": "http://www.wikidata.org/entity/Q359878",
+    "label": "Erasmus van Formiae",
+    "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Falkensteiner%20Retabel%20Drehfl%C3%BCgel%20rechts%20au%C3%9Fen.jpg",
+    "schildering_ids": [
+      "16708"
     ]
   },
   {
@@ -9797,6 +9836,14 @@
     "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Karty%20do%20gry%20.%20Playing%20card.JPG",
     "schildering_ids": [
       "16469"
+    ]
+  },
+  {
+    "uri": "http://www.wikidata.org/entity/Q48438",
+    "label": "Sint Joris",
+    "afbeelding": "http://commons.wikimedia.org/wiki/Special:FilePath/Icon%20of%20Saint%20George%2C%2014th%20century%20from%20Constantinople%2C%20Byzantine%20and%20Christian%20Museum%2C%20Athens.jpg",
+    "schildering_ids": [
+      "16718"
     ]
   },
   {
